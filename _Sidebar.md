@@ -1,6 +1,6 @@
 * [Home](https://github.com/pkohler01/pkohler01/wiki)
 * [Knowledge Centered Service (KCS)](https://github.com/pkohler01/pkohler01/wiki/Knowledge-Centered-Service-(KCS))
-  * [UFFA!](https://github.com/pkohler01/pkohler01/wiki/UFFA!)
+  * [UFFA: Use It, Flag It, Fix It, Add It](https://github.com/pkohler01/pkohler01/wiki/UFFA!)
 * [Lean Fundamentals](https://github.com/pkohler01/pkohler01/wiki/Lean-Fundamentals)
 * [Kaizen Basics](https://github.com/pkohler01/pkohler01/wiki/Kaizen-Basics)
 * [YAML Syntax](https://github.com/pkohler01/pkohler01/wiki/YAML-Syntax)
