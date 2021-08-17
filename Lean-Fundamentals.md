@@ -41,7 +41,7 @@ A lean culture is focused on individuals and their creativity and on improvement
 A lean organization will gain a competitive advantage by being able to service the customer with the lowest costs, highest quality and reliability and shortest lead times.
 
 ## What is Lean Thinking?
-![Lean](https://github.com/pkohler01/Wiki/blob/72c568af3e19ac6cb79ba9ef7b6f004068ac2101/images/lean-value-stream.PNG)
+![Lean](https://github.com/pkohler01/pkohler01/blob/e2b7aa028361db7508ad983f744eac8233572cc9/images/lean-value-stream.png)
 ### Lean Principles
 Applying Lean principles in a Lean culture is essential if there is to be a true minimization of waste throughout the Enterprise.
 * Specify Value
